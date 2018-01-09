@@ -61,9 +61,28 @@ here are our api routes:
 
 
 ### /api/reviews
+**GET /api/reviews** 
+* returns all reviews
+
+**GET /api/reviews/products/:productId**
+* returns all reviews about a specific product
+
+**POST/api/reviews**
+* takes an object full of review information 
+* creates a new instance on the review model
+
+**DELETE: /api/reviews/:reviewId**
+* deletes the review with that id
+
 
 
 ### /api/categories
+**GET /api/categories** 
+* returns all categories
+
+**POST/api/categories**
+* takes an object full of category information 
+* creates a new instance on the categories model
 
 
 ### /api/cart
