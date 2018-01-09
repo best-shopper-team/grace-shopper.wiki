@@ -3,10 +3,10 @@ here are our api routes:
 
 ### /api/products
 
-_GET_ /api/products
+_GET_ **/api/products**
 * returns all products
 
-_GET_ /api/products/:productId
+_GET_ **/api/products/:productId**
 * returns all info about a specific product
 
 _POST_ /api/products
