@@ -45,6 +45,10 @@ _GET_ /api/orders
 _GET_ /api/orders/user/:userId
  - returns all orders for a specific user
 
+_GET_ /api/orders/user/:userId/cart
+ - returns all orders for a specific user
+ - only returns non-ordered orders
+
 _GET_ /api/orders/:orderId
  - gets all information for a specific order
  - unless admin: only a user who owns that order can see this
@@ -85,4 +89,3 @@ _POST_ /api/categories
 * creates a new instance on the categories model
 
 
-### /api/cart
