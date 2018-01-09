@@ -70,7 +70,7 @@ _POST_ /api/orderItems/order/:orderId
  - used when you update items in a cart
  - send order item id and quantity
 
-_PUT_ /api/orderItems/:orderItemId/order/:orderId
+_PUT_ /api/orderItems/:orderItemId
  - updates order items within a specific instance on the orderItems model
  - used when you update items in a cart
 
