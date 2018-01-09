@@ -59,8 +59,21 @@ _POST_ /api/orders
 
 _PUT_ /api/orders/:orderId
  - takes object with updated order info
- - only really editing order status
- - also editing purchase time
+ - editing order status
+ - editing purchase time
+
+
+
+### /api/orderItems
+_POST_ /api/orderItems/:orderId
+ - takes object with updated order info
+ - used when you update items in a cart
+
+_PUT_ /api/orders/:orderId/cartItems
+ - takes object with updated order info
+ - used when you update items in a cart
+
+
 
 
 
