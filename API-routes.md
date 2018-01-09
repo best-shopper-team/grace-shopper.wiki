@@ -106,12 +106,12 @@ _POST_ /api/categories
 
 
 
-### /api/productCategories
+### /api/prodCat
 _POST_ /api/productCategories
 * adds a new instance on prod_cat
 * happens when an admin adds a new category to a product
 
-_DELETE_ /api/productCategories
+_DELETE_ /api/prodCat
 * removes an instance from prod_cat
 * happens when an admin removes a category from a product
 
