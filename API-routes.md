@@ -3,57 +3,57 @@ here are our api routes:
 
 ### /api/products
 
-_GET /api/products_
+_GET_ /api/products
 * returns all products
 
-_GET /api/products/:productId_
+_GET_ /api/products/:productId
 * returns all info about a specific product
 
-_POST/api/products_
+_POST_ /api/products
 * takes an object full of product information 
 * creates a new instance on the products model
 
-_PUT /api/products/:productId_
+_PUT_ /api/products/:productId
 * takes object with updated product info
 * updates the product with the id
 
-_DELETE: /api/products/:productId_
+_DELETE_ /api/products/:productId
 * deletes the product with that id
 
 
 
 
 ### /api/users
-_GET /api/users_
+_GET_ /api/users
  - returns all users
 
-_POST /api/users_
+_POST_ /api/users
  - takes an object full of NEW user information 
  - creates a new instance on the users model
 
-_PUT /api/users/:userId_
+_PUT_ /api/users/:userId
  - takes object with updated user info
  - updates the user with that id
  - this might include deactivating the user, which is kind of like deleting them
 
 
 ### /api/orders
-_GET /api/orders_
+_GET_ /api/orders
  - returns all orders
  - only available to admins
 
-_GET: /api/orders/user/:userId_
+_GET_ /api/orders/user/:userId
  - returns all orders for a specific user
 
-_GET: /api/orders/:orderId_
+_GET_ /api/orders/:orderId
  - gets all information for a specific order
  - unless admin: only a user who owns that order can see this
 
-_POST /api/orders_
+_POST_ /api/orders
  - takes an object full of order information 
  - creates a new instance on the orders model
 
-_PUT /api/orders/:orderId_
+_PUT_ /api/orders/:orderId
  - takes object with updated order info
  - only really editing order status
  - also editing purchase time
@@ -61,26 +61,26 @@ _PUT /api/orders/:orderId_
 
 
 ### /api/reviews
-_GET /api/reviews_ 
+_GET_ /api/reviews
 * returns all reviews
 
-_GET /api/reviews/products/:productId_
+_GET_ /api/reviews/products/:productId
 * returns all reviews about a specific product
 
-_POST/api/reviews_
+_POST_ /api/reviews
 * takes an object full of review information 
 * creates a new instance on the review model
 
-_DELETE: /api/reviews/:reviewId_
+_DELETE_ /api/reviews/:reviewId
 * deletes the review with that id
 
 
 
 ### /api/categories
-_GET /api/categories_
+_GET_ /api/categories
 * returns all categories
 
-_POST/api/categories_
+_POST_ /api/categories
 * takes an object full of category information 
 * creates a new instance on the categories model
 
