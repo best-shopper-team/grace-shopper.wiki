@@ -105,3 +105,13 @@ _POST_ /api/categories
 * creates a new instance on the categories model
 
 
+
+### /api/productCategories
+_POST_ /api/productCategories
+* adds a new instance on prod_cat
+* happens when an admin adds a new category to a product
+
+_DELETE_ /api/productCategories
+* removes an instance from prod_cat
+* happens when an admin removes a category from a product
+
