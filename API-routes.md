@@ -5,14 +5,18 @@ here are our api routes:
 
 GET: 
 * returns all products
+
 GET: /api/products/:productId
 * returns all info about a specific product
+
 POST:
 * takes an object full of product information 
 * creates a new instance on the products model
+
 PUT: /api/products/:productId
 * takes object with updated product info
 * updates the product with the id
+
 DELETE: /api/products/:productId
 * deletes the product with that id
 
