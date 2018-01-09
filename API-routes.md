@@ -107,7 +107,7 @@ _POST_ /api/categories
 
 
 ### /api/prodCat
-_POST_ /api/productCategories
+_POST_ /api/prodCat
 * adds a new instance on prod_cat
 * happens when an admin adds a new category to a product
 
