@@ -65,14 +65,17 @@ _PUT_ /api/orders/:orderId
 
 
 ### /api/orderItems
-_POST_ /api/orderItems/:orderId
+_POST_ /api/orderItems/order/:orderId
  - takes object with updated order info
  - used when you update items in a cart
+ - send order item id and quantity
 
-_PUT_ /api/orders/:orderId/cartItems
- - takes object with updated order info
+_PUT_ /api/orderItems/:orderItemId/order/:orderId
+ - updates order items within a specific instance on the orderItems model
  - used when you update items in a cart
 
+_DELETE_ /api/orderItems/:orderItemId/order/:orderId
+ - removes order items from the orderItems model
 
 
 
