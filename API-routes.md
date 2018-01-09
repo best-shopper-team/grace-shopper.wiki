@@ -1,7 +1,7 @@
 here are our api routes:
 
 
-_### /api/products_
+### /api/products
 
 **GET /api/products** 
 * returns all products
@@ -23,7 +23,7 @@ _### /api/products_
 
 
 
-_### /api/users_
+### /api/users
 **GET /api/users**
  - returns all users
 
@@ -37,7 +37,7 @@ _### /api/users_
  - this might include deactivating the user, which is kind of like deleting them
 
 
-_### /api/orders_
+### /api/orders
 **GET /api/orders**
  - returns all orders
  - only available to admins
@@ -60,10 +60,10 @@ _### /api/orders_
 
 
 
-_### /api/reviews_
+### /api/reviews
 
 
-_### /api/categories_
+### /api/categories
 
 
-_### /api/cart_
+### /api/cart
