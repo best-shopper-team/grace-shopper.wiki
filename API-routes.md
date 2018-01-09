@@ -16,7 +16,9 @@ DELETE: /api/products/:productId
  - deletes the product with that id
 
 
-/api/users
+
+
+###/api/users
 GET: 
  - returns all users
 POST:
@@ -28,7 +30,7 @@ PUT: /api/users/:userId
  - this might include deactivating the user, which is kind of like deleting them
 
 
-/api/orders
+###/api/orders
 GET: /api/orders
  - returns all orders
  - only available to admins
