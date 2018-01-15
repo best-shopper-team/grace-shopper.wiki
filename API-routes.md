@@ -32,16 +32,18 @@ _POST_ /api/users
  - takes an object full of NEW user information 
  - creates a new instance on the users model
 
-_PUT_ /api/users/:userId
- - takes object with updated user info
- - updates the user with that id
- - this might include deactivating the user, which is kind of like deleting them
+MOVED TO ADMIN
+`_PUT_ /api/users/:userId`
+ `- takes object with updated user info`
+ `- updates the user with that id`
+ `- this might include deactivating the user, which is kind of like deleting them`
 
 
 ### /api/orders
-_GET_ /api/orders
- - returns all orders
- - only available to admins
+moved to admin
+`_GET_ /api/orders`
+ `- returns all orders`
+ `- only available to admins`
 
 _GET_ /api/orders/user/:userId
  - returns all orders for a specific user
@@ -92,8 +94,9 @@ _POST_ /api/reviews
 * takes an object full of review information 
 * creates a new instance on the review model
 
-_DELETE_ /api/reviews/:reviewId
-* deletes the review with that id
+moved to admin
+`_DELETE_ /api/reviews/:reviewId`
+`* deletes the review with that id`
 
 
 
@@ -101,9 +104,11 @@ _DELETE_ /api/reviews/:reviewId
 _GET_ /api/categories
 * returns all categories
 
-_POST_ /api/categories
-* takes an object full of category information 
-* creates a new instance on the categories model
+
+moved to admin
+`_POST_ /api/categories`
+`* takes an object full of category information `
+`* creates a new instance on the categories model`
 
 
 
