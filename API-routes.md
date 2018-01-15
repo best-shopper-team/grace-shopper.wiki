@@ -112,12 +112,6 @@ moved to admin
 
 
 
-### /api/prodCat
-_POST_ /api/prodCat
-* adds a new instance on prod_cat
-* happens when an admin adds a new category to a product
-
-
 
 ### ADMIN ONLY ROUTES
 _GET_ /api/admin/orders
