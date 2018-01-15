@@ -9,16 +9,17 @@ _GET_ /api/products
 _GET_ /api/products/:productId
 * returns all info about a specific product
 
-_POST_ /api/products
-* takes an object full of product information 
-* creates a new instance on the products model
+moved to admin:
+``_POST_ /api/products``
+``* takes an object full of product information ``
+``* creates a new instance on the products model``
 
-_PUT_ /api/products/:productId
-* takes object with updated product info
-* updates the product with the id
+`_PUT_ /api/products/:productId`
+`* takes object with updated product info`
+`* updates the product with the id`
 
-_DELETE_ /api/products/:productId
-* deletes the product with that id
+`_DELETE_ /api/products/:productId`
+`* deletes the product with that id`
 
 
 
@@ -111,3 +112,15 @@ _POST_ /api/prodCat
 * adds a new instance on prod_cat
 * happens when an admin adds a new category to a product
 
+
+
+### ADMIN ONLY ROUTES
+_GET_ /api/admin/orders
+
+_POST_ /api/admin/categories
+
+_POST_ /api/admin/products
+
+_PUT_ /api/admin/products/:productId
+
+_DELETE_ /api/admin/products/:productId
